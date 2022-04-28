@@ -67,3 +67,6 @@ root.render(
 );
 
 ```
+
+### 참조
+https://www.npmjs.com/package/redux-persist
