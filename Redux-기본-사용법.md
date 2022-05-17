@@ -62,6 +62,7 @@ export default Post;
 
 ```javascript
 import { useDispatch } from "react-redux";
+import { setUser } from "../modules/userReducer";
 
 export default function Login() {
   const dispatch = useDispatch();
